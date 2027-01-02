@@ -123,7 +123,7 @@
         <li><strong>Notifications (POST_NOTIFICATIONS)</strong>: for the event reminders you set and the daily summary.</li>
         <li><strong>Exact alarms (USE_EXACT_ALARM / SCHEDULE_EXACT_ALARM)</strong>: to deliver event reminders at the time you set.</li>
         <li><strong>Start at boot (RECEIVE_BOOT_COMPLETED)</strong>: to schedule reminders, widgets and automatic backup again after the phone restarts.</li>
-        <li><strong>Internet (INTERNET) and network state (ACCESS_NETWORK_STATE)</strong>: to buy and restore the Pro plan, and to back up to and restore from Google Drive.</li>
+        <li><strong>Internet (INTERNET) and network state (ACCESS_NETWORK_STATE)</strong>: to buy and restore the Pro plan, to check Google Play for a new version of the App, and to back up to and restore from Google Drive.</li>
         <li><strong>In-app billing (com.android.vending.BILLING)</strong>: to buy and restore the Pro plan through Google Play.</li>
         <li><strong>Wake lock and foreground service (WAKE_LOCK / FOREGROUND_SERVICE)</strong>: to finish an automatic backup (used by WorkManager, a standard Android library).</li>
     </ul>
@@ -131,6 +131,8 @@
     <h2>9. Third-party services</h2>
     <h3>Google Play (payment and distribution)</h3>
     <p>The App uses Google Play Billing for the purchase of the Pro plan. Payment information is managed by Google, and we never receive your card number or similar details. The Google Play Billing component may send Google information about how purchase processing worked. This does not include the events you enter. In the Google Play management console, we may see order information such as the order number, date and time, amount and country. Depending on your device settings, Google may collect information about app crashes and problems, and we may see it to the extent that Google provides it in a form that does not identify individuals.</p>
+    <h3>Google Play In-App Updates (update notice)</h3>
+    <p>When you open the App, it uses Google Play's in-app update library to check whether a new version is available on Google Play, and if so, shows a notice. This check is handled between your device and Google Play. We do not receive any information from it.</p>
     <h3>Google Drive and Google Play services (backup)</h3>
     <p>These are used for the backup in Section 5. <a href="https://policies.google.com/privacy?hl=en">Google's Privacy Policy</a> applies to how Google handles information.</p>
 
@@ -150,6 +152,7 @@
 
     <div class="footer">
         Established: January 1, 2027<br>
+        Revised: January 2, 2027 (added the update notice)<br>
         © 2027 BunDev
     </div>
 </div>
